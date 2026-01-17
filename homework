@@ -1,0 +1,33 @@
+#id 
+#name
+#grade
+#total marks
+#average
+from fastapi import FastAPI
+from pydantic import BaseModel
+
+app = FastAPI
+
+class Student(BaseModel):
+    id: int
+    name: str
+    total_marks: float
+    average_marks: float
+
+Students = []
+@app.post('/student')
+def create_Student(Student: Student):
+    Student.append(Student)
+    return {
+        "message": "Student added successfully",
+        "data": Student
+    }
+@app.get("/Student")
+def get_Student():
+    return Student
+@app.get("/Student/{Student_id}")
+def get_Student(Student_id: int):
+    for Student in Students:
+        if Student.id == Student_id:
+            return Student
+    return {"error": "Student not found"}

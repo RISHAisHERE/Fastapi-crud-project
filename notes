@@ -1,0 +1,48 @@
+"""
+pip freeze = freeze/tells you abt all the libraries in terminal:
+annotated-doc==0.0.3
+annotated-types==0.7.0
+anyio==4.11.0
+fastapi==0.121.0
+idna==3.11
+pydantic==2.12.4
+pydantic_core==2.41.5
+sniffio==1.3.1
+starlette==0.49.3
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+
+pip freeze > [name] =  stores library names in a file:
+see try.py
+
+pip install uvicorn = public server
+
+uvicorn [name]:app --reload
+"""
+
+#main:
+
+"""
+from fastapi import FastAPI 
+app = FastAPI
+@app.get("get-message")
+def get_messages():
+    return{"message":"Hello World"}
+"""
+#then
+
+#http://127.0.0.1:8000/docs on google
+
+"""
+POST = Create or insert new data
+GET = to retrieve
+PUT = change all peices of data
+PATCH = change a paticular peaice of data
+"""
+
+
+#github = collaboration
+
+
+#python -m pip install fastapi uvicorn
+#pip install fast api
